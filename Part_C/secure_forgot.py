@@ -1,6 +1,5 @@
 """
 Part C(i) — Hardened Password Reset Endpoint
-CSF Security Assignment | Kinley Tenzin Yonten
 
 Fixes all five vulnerabilities from Part A(ii):
   1. Cryptographically random token  (secrets.token_hex)
